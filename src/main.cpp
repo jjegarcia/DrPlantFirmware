@@ -8,12 +8,17 @@
 #include "addons/RTDBHelper.h"
 
 // --- CONFIGURATION ---
-#define WIFI_SSID "YOUR_WIFI_NAME"
-#define WIFI_PASSWORD "YOUR_WIFI_PASSWORD"
+#define WIFI_SSID "RickyRooms Flat"
+#define WIFI_PASSWORD "RickyRooms"
 
 // From Firebase Console > Project Settings > Service Accounts > Database Secrets
-#define API_KEY "YOUR_FIREBASE_API_KEY"
-#define DATABASE_URL "https://your-project-id.firebaseio.com/"
+// #define API_KEY "YOUR_FIREBASE_API_KEY" ///* 2. Define the API Key */
+#define API_KEY "AIzaSyAevqWIEvp3LruApovAREKFK04oOjhG7CM" //"AIzaSyBJkeTgiUT2fZHOCa6IKQXHpxGxyQpXYJU"
+
+/* 3. Define the RTDB URL */
+#define DATABASE_URL "https://esp32-47542-default-rtdb.europe-west1.firebasedatabase.app/"
+
+// #define DATABASE_URL "https://your-project-id.firebaseio.com/"
 
 // Pins
 #define LED_PIN 2
