@@ -8,8 +8,8 @@
 #include "addons/RTDBHelper.h"
 
 // --- CONFIGURATION ---
-#define WIFI_SSID "YOUR_WIFI_NAME"
-#define WIFI_PASSWORD "YOUR_WIFI_PASSWORD"
+#define WIFI_SSID "RickyRooms Flat"
+#define WIFI_PASSWORD "RickyRooms"
 
 // From Firebase Console > Project Settings > Service Accounts > Database Secrets
 // #define API_KEY "YOUR_FIREBASE_API_KEY" ///* 2. Define the API Key */
